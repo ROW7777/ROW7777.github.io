@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Política de Privacidad — GeminiImplementation</title>
+    <style>
+      :root {
+        --bg: #f5f7f5;
+        --card: #ffffff;
+        --text: #1c2621;
+        --muted: #52635b;
+        --accent: #3d6b59;
+        --border: #dce5e0;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #111614;
+          --card: #1a221e;
+          --text: #edf2ef;
+          --muted: #a6b7af;
+          --accent: #7eb59c;
+          --border: #2a3630;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+        padding: 2rem 1rem;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 2.25rem;
+      }
+      h1 { margin-top: 0; font-size: 1.7rem; color: var(--accent); }
+      h2 { font-size: 1.12rem; margin-top: 1.6rem; }
+      .muted { color: var(--muted); font-size: 0.9rem; }
+      nav {
+        margin-top: 2rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--border);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+      a { color: var(--accent); text-decoration: none; font-weight: 600; }
+      a:hover { text-decoration: underline; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Política de Privacidad</h1>
+      <p class="muted">Última actualización: 31 de diciembre de 2026 · Aplicación: <strong>GeminiImplementation</strong></p>
+
+      <h2>1. Uso personal y privado</h2>
+      <p>
+        <strong>GeminiImplementation</strong> es un proyecto personal de un solo usuario ejecutado en
+        infraestructura privada y auto-hospedada del propietario. No está destinado al público general,
+        no cuenta con registros de terceros ni monetización.
+      </p>
+
+      <h2>2. Datos y permisos de Google solicitados</h2>
+      <p>
+        Cuando el propietario autoriza su cuenta mediante Google OAuth 2.0, la aplicación solicita
+        únicamente los permisos necesarios para operar sus flujos personales:
+      </p>
+      <ul>
+        <li><strong>Perfil y correo básico (<code>openid</code>, <code>userinfo.email</code>, <code>userinfo.profile</code>):</strong> verificar la identidad exacta del único usuario autorizado.</li>
+        <li><strong>Google Drive (<code>drive</code> / <code>drive.file</code>):</strong> crear carpetas propias, respaldar grabaciones, notas y reportes generados por el usuario, y leer archivos depositados en su bandeja de entrada.</li>
+        <li><strong>Google Calendar (<code>calendar</code>):</strong> crear y actualizar citas y tareas únicamente en un calendario secundario personal (por ejemplo, <em>Terapia</em>) y solo tras confirmación explícita del usuario.</li>
+      </ul>
+
+      <h2>3. Uso limitado (Google API Services User Data Policy)</h2>
+      <p>
+        El uso y transferencia de la información recibida de las APIs de Google cumple estrictamente con la
+        <strong>Política de Datos de Usuario de los Servicios API de Google</strong>, incluidos los requisitos de
+        <strong>Uso Limitado (Limited Use)</strong>:
+      </p>
+      <ul>
+        <li>Los datos nunca se venden, alquilan ni comparten con terceros con fines comerciales o publicitarios.</li>
+        <li>Los datos personales nunca se utilizan para entrenar modelos de inteligencia artificial externos.</li>
+        <li>El acceso ocurre exclusivamente para ejecutar las funciones personales solicitadas por el propietario.</li>
+      </ul>
+
+      <h2>4. Almacenamiento, seguridad y retención</h2>
+      <p>
+        Los tokens OAuth y metadatos de sesión se almacenan localmente en el servidor privado del propietario
+        con permisos restringidos de archivo (<code>chmod 600</code>) y excluidos de cualquier repositorio público.
+        No se almacenan credenciales ni contraseñas en servidores de terceros.
+      </p>
+
+      <h2>5. Revocación de acceso y eliminación de datos</h2>
+      <p>
+        El propietario puede revocar el acceso en cualquier momento desde la página de permisos de Google:
+        <a href="https://myaccount.google.com/permissions" target="_blank" rel="noreferrer">https://myaccount.google.com/permissions</a>,
+        y eliminar los archivos locales de token y base de datos directamente en su equipo.
+      </p>
+
+      <h2>6. Contacto</h2>
+      <p>
+        Para cualquier consulta relacionada con esta política, escribe a:
+        <a href="mailto:rabbidofwar@gmail.com">rabbidofwar@gmail.com</a>.
+      </p>
+
+      <nav>
+        <a href="./index.html">Inicio</a>
+        <a href="./terms.html">Condiciones del Servicio</a>
+      </nav>
+    </main>
+  </body>
+</html>

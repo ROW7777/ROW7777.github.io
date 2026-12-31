@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>GeminiImplementation — Asistentes Personales Privados</title>
+    <style>
+      :root {
+        --bg: #f5f7f5;
+        --card: #ffffff;
+        --text: #1c2621;
+        --muted: #52635b;
+        --accent: #3d6b59;
+        --border: #dce5e0;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #111614;
+          --card: #1a221e;
+          --text: #edf2ef;
+          --muted: #a6b7af;
+          --accent: #7eb59c;
+          --border: #2a3630;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+        padding: 2rem 1rem;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 2.25rem;
+      }
+      h1 { margin-top: 0; font-size: 1.75rem; color: var(--accent); }
+      h2 { font-size: 1.15rem; margin-top: 1.75rem; }
+      p, li { color: var(--text); }
+      .muted { color: var(--muted); font-size: 0.92rem; }
+      .badge {
+        display: inline-block;
+        padding: 0.25rem 0.65rem;
+        border-radius: 999px;
+        background: color-mix(in srgb, var(--accent) 14%, transparent);
+        color: var(--accent);
+        font-size: 0.82rem;
+        font-weight: 600;
+        margin-bottom: 0.75rem;
+      }
+      nav {
+        margin-top: 2rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--border);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+      a { color: var(--accent); text-decoration: none; font-weight: 600; }
+      a:hover { text-decoration: underline; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <span class="badge">Uso personal privado · Auto-hospedado</span>
+      <h1>GeminiImplementation</h1>
+      <p>
+        <strong>GeminiImplementation</strong> es un conjunto de herramientas y asistentes personales
+        de un solo usuario ejecutados de forma local/auto-hospedada para uso exclusivamente privado:
+      </p>
+      <ul>
+        <li>
+          <strong>Agente Personal de Seguimiento Terapéutico:</strong> herramienta privada de memoria,
+          síntesis, organización de notas, archivos y trazabilidad de citas y tareas.
+          No emite diagnósticos clínicos ni reemplaza la atención de un profesional de la salud.
+        </li>
+        <li>
+          <strong>Transformador de Ideas Musicales:</strong> flujo personal para respaldar grabaciones
+          de audio y notas técnicas en Google Drive propio.
+        </li>
+      </ul>
+
+      <h2>Acceso y alcance</h2>
+      <p class="muted">
+        Estas aplicaciones no ofrecen registro público, no comercializan servicios ni están abiertas a
+        terceros. La autenticación OAuth 2.0 se utiliza únicamente para conectar la cuenta personal
+        del propietario con sus propios recursos de Google Drive y Google Calendar.
+      </p>
+
+      <h2>Contacto</h2>
+      <p>
+        Correo de soporte: <a href="mailto:rabbidofwar@gmail.com">rabbidofwar@gmail.com</a>
+      </p>
+
+      <nav>
+        <a href="./privacy.html">Política de Privacidad</a>
+        <a href="./terms.html">Condiciones del Servicio</a>
+      </nav>
+    </main>
+  </body>
+</html>
